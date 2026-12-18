@@ -155,6 +155,61 @@ export const TEAM_MEMBERS = [
     },
   },
   {
+    slug: "nisha-smith",
+    name: "Nisha Smith",
+    role: "Director of Operations",
+    image: nishaSmithImg,
+    mobileImage: nishaSmithImgMobile,
+    linkedin: "https://www.linkedin.com/in/nisha-smith-a6118b41/",
+    bio: [
+      "Nisha Smith brings more than 25 years of experience in commercial real estate, business operations, and cross-border advisory. As Director of Operations at Impex Capital Group, she oversees transaction coordination, lender communications, SREO management, and operational processes across the firm's active portfolio and deal pipeline.",
+      "Over the past year, she has played a key role in the firm's expansion across 23 states and the execution of more than 15 acquisition and development transactions totaling over $1 billion in property value. Based in Houston, Nisha works closely with lenders, developers, legal teams, and strategic partners to ensure efficient execution and operational excellence.",
+    ],
+    seo: {
+      title: "Nisha Smith | Director of Operations | Impex Capital Group",
+      description:
+        "Read the professional profile and biography of Nisha Smith, Director of Operations at Impex Capital Group. Learn about their real estate investment expertise and leadership.",
+    },
+    structuredPersonBio:
+      "Nisha Smith serves as Director of Operations at Impex Capital Group, where she oversees transaction coordination, lender communications, SREO management, and operational processes across the firm's active portfolio and deal pipeline.",
+    detail: {
+      heroEyebrow: "Executive Leadership",
+      heroRoleLine: "Director of Operations",
+      companyLine: "IMPEX Capital Group",
+      bioKicker: "EXECUTIVE PROFILE",
+      bioTitle: "Driving Operational Excellence Across a Growing Real Estate Platform",
+      longBio: [
+        "Nisha Smith serves as Director of Operations at Impex Capital Group, where she oversees transaction coordination, lender communications, SREO management, and operational processes across the firm's active portfolio and deal pipeline.",
+        "With more than 25 years of experience spanning commercial real estate, business operations, financial services, and cross-border advisory, Nisha plays a key role in supporting the firm's continued growth through efficient execution, operational oversight, and cross-functional coordination.",
+        "Over the past year, Nisha has contributed to Impex Capital Group's expansion across 23 states and supported the successful execution of more than 15 acquisition and development transactions totaling over $1 billion in property value. She works closely with lenders, developers, legal teams, and strategic partners to help ensure smooth transaction execution and operational excellence throughout the investment lifecycle.",
+        "Before joining Impex Capital Group, Nisha held leadership positions with globally recognized organizations including Citibank and DoubleTree Hotels. As Vice President at Citibank, she helped develop and expand the bank's Non-Resident Indian (NRI) business across the Southern United States, building strong client relationships and leading new business development initiatives.",
+        "In 2011, Nisha transitioned into real estate advisory, supporting cross-border investment activity between the United States and India. Her experience in business operations, investor coordination, and transaction management continues to strengthen Impex Capital Group's operational platform and long-term growth strategy.",
+        "Based in Houston, Texas, Nisha works closely with lenders, developers, legal teams, and investment partners to support disciplined execution across the firm's expanding real estate portfolio.",
+      ],
+      eduKicker: "RECOGNITION",
+      eduTitle: "Education & Professional Experience",
+      eduCards: [
+        {
+          variant: "text",
+          iconClass: "fa-solid fa-graduation-cap",
+          heading: "Education",
+          body: "Over 25 years of leadership experience across commercial real estate, financial services, business operations, and cross-border advisory.",
+        },
+        {
+          variant: "list",
+          iconClass: "fa-regular fa-star",
+          heading: "Professional Experience",
+          items: [
+            "Director of Operations – Impex Capital Group",
+            "Real Estate Consultant – U.S. & Indian Markets",
+            "Vice President – Citibank",
+            "Management Roles – DoubleTree Hotels",
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "fahd-mulawwah",
     name: "Fahd Mulawwah",
     role: "Chief Risk Officer",
@@ -209,61 +264,6 @@ export const TEAM_MEMBERS = [
             "Chief Risk Officer – IMPEX Capital Group",
             "Former Managing Director – Shieldstone Holdings",
             "Expertise in Credit Structuring & Risk Management",
-          ],
-        },
-      ],
-    },
-  },
-  {
-    slug: "nisha-smith",
-    name: "Nisha Smith",
-    role: "Director of Operations",
-    image: nishaSmithImg,
-    mobileImage: nishaSmithImgMobile,
-    linkedin: "https://www.linkedin.com/in/nisha-smith-a6118b41/",
-    bio: [
-      "Nisha Smith brings more than 25 years of experience in commercial real estate, business operations, and cross-border advisory. As Director of Operations at Impex Capital Group, she oversees transaction coordination, lender communications, SREO management, and operational processes across the firm's active portfolio and deal pipeline.",
-      "Over the past year, she has played a key role in the firm's expansion across 23 states and the execution of more than 15 acquisition and development transactions totaling over $1 billion in property value. Based in Houston, Nisha works closely with lenders, developers, legal teams, and strategic partners to ensure efficient execution and operational excellence.",
-    ],
-    seo: {
-      title: "Nisha Smith | Director of Operations | Impex Capital Group",
-      description:
-        "Read the professional profile and biography of Nisha Smith, Director of Operations at Impex Capital Group. Learn about their real estate investment expertise and leadership.",
-    },
-    structuredPersonBio:
-      "Nisha Smith serves as Director of Operations at Impex Capital Group, where she oversees transaction coordination, lender communications, SREO management, and operational processes across the firm's active portfolio and deal pipeline.",
-    detail: {
-      heroEyebrow: "Executive Leadership",
-      heroRoleLine: "Director of Operations",
-      companyLine: "IMPEX Capital Group",
-      bioKicker: "EXECUTIVE PROFILE",
-      bioTitle: "Driving Operational Excellence Across a Growing Real Estate Platform",
-      longBio: [
-        "Nisha Smith serves as Director of Operations at Impex Capital Group, where she oversees transaction coordination, lender communications, SREO management, and operational processes across the firm's active portfolio and deal pipeline.",
-        "With more than 25 years of experience spanning commercial real estate, business operations, financial services, and cross-border advisory, Nisha plays a key role in supporting the firm's continued growth through efficient execution, operational oversight, and cross-functional coordination.",
-        "Over the past year, Nisha has contributed to Impex Capital Group's expansion across 23 states and supported the successful execution of more than 15 acquisition and development transactions totaling over $1 billion in property value. She works closely with lenders, developers, legal teams, and strategic partners to help ensure smooth transaction execution and operational excellence throughout the investment lifecycle.",
-        "Before joining Impex Capital Group, Nisha held leadership positions with globally recognized organizations including Citibank and DoubleTree Hotels. As Vice President at Citibank, she helped develop and expand the bank's Non-Resident Indian (NRI) business across the Southern United States, building strong client relationships and leading new business development initiatives.",
-        "In 2011, Nisha transitioned into real estate advisory, supporting cross-border investment activity between the United States and India. Her experience in business operations, investor coordination, and transaction management continues to strengthen Impex Capital Group's operational platform and long-term growth strategy.",
-        "Based in Houston, Texas, Nisha works closely with lenders, developers, legal teams, and investment partners to support disciplined execution across the firm's expanding real estate portfolio.",
-      ],
-      eduKicker: "RECOGNITION",
-      eduTitle: "Education & Professional Experience",
-      eduCards: [
-        {
-          variant: "text",
-          iconClass: "fa-solid fa-graduation-cap",
-          heading: "Education",
-          body: "Over 25 years of leadership experience across commercial real estate, financial services, business operations, and cross-border advisory.",
-        },
-        {
-          variant: "list",
-          iconClass: "fa-regular fa-star",
-          heading: "Professional Experience",
-          items: [
-            "Director of Operations – Impex Capital Group",
-            "Real Estate Consultant – U.S. & Indian Markets",
-            "Vice President – Citibank",
-            "Management Roles – DoubleTree Hotels",
           ],
         },
       ],
